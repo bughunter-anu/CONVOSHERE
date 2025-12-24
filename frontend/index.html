@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ConvoSphere</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>ConvoSphere</h1>
+
+<div id="loginBox">
+  <input type="text" id="username" placeholder="Enter username">
+  <button onclick="login()">Login</button>
+</div>
+
+<div id="postBox" style="display:none;">
+  <textarea id="postText" placeholder="What's on your mind?"></textarea>
+  <button onclick="createPost()">Post</button>
+</div>
+
+<div id="feed"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
